@@ -1,0 +1,33 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Raw Datasets & Generated Splits (Do not commit large datasets to GitHub)
+data/raw/
+data/splits/
+*.zip
+*.tar.gz
+
+# Oversized Trained Model Weights (Host via GitHub Releases / Google Drive)
+models/*.keras
+models/*.h5
+models/*.pb
+models/*.tflite
+
+# Local OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log

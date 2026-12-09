@@ -1,0 +1,28 @@
+{
+  "timestamp_utc": "2026-12-09T16:41:11.854722+00:00",
+  "seed": 42,
+  "cpu_fast_mode": true,
+  "max_per_class": 150,
+  "batch_size": 16,
+  "num_classes": 38,
+  "models_trained": {
+    "custom_cnn": {
+      "model_name": "Custom CNN",
+      "model_path": "C:\\Users\\divya\\Downloads\\PlantCare-AI\\PlantCare-AI\\models\\custom_cnn_best.keras",
+      "epochs_completed": 10,
+      "training_seconds": 4110.66,
+      "best_val_accuracy": 0.6994152069091797,
+      "best_val_loss": 0.9517512321472168
+    },
+    "efficientnetb0": {
+      "model_name": "EfficientNetB0",
+      "model_path": "C:\\Users\\divya\\Downloads\\PlantCare-AI\\PlantCare-AI\\models\\efficientnetb0_best.keras",
+      "stage1_epochs": 6,
+      "total_epochs_completed": 10,
+      "unfrozen_backbone_layers": 20,
+      "training_seconds": 924.82,
+      "best_val_accuracy": 0.9239766001701355,
+      "best_val_loss": 0.2325315624475479
+    }
+  }
+}

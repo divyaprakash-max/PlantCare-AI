@@ -1,0 +1,12 @@
+{
+  "model": "Custom CNN",
+  "test_samples": 855,
+  "num_classes": 38,
+  "accuracy": 0.6994,
+  "weighted_precision": 0.7447,
+  "weighted_recall": 0.6994,
+  "weighted_f1": 0.6886,
+  "macro_precision": 0.7447,
+  "macro_recall": 0.6997,
+  "macro_f1": 0.6889
+}

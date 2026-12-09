@@ -1,0 +1,12 @@
+{
+  "model": "EfficientNetB0",
+  "test_samples": 855,
+  "num_classes": 38,
+  "accuracy": 0.9263,
+  "weighted_precision": 0.9317,
+  "weighted_recall": 0.9263,
+  "weighted_f1": 0.9268,
+  "macro_precision": 0.9316,
+  "macro_recall": 0.9263,
+  "macro_f1": 0.9268
+}

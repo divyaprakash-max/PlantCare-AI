@@ -1,0 +1,16 @@
+# PlantCare AI - Stable, Windows & Python 3.11/3.12 Compatible Dependencies
+# Recommended Python: 3.11 or 3.12 (Streamlit 1.66+ dropped Python 3.10; TF 2.22 supports 3.10-3.14)
+# Install inside a virtual environment: pip install -r requirements.txt
+
+tensorflow>=2.18.0,<2.23.0
+numpy>=1.26.4,<2.2.0
+pandas>=2.2.0,<3.0.0
+scikit-learn>=1.5.0,<1.8.0
+opencv-python>=4.10.0,<5.2.0
+Pillow>=10.4.0,<12.0.0
+matplotlib>=3.9.0,<3.11.0
+seaborn>=0.13.2,<0.14.0
+streamlit>=1.40.0,<1.70.0
+pytest>=8.3.0,<9.1.0
+jupyter>=1.1.0,<2.0.0
+ipykernel>=6.29.0,<7.0.0
